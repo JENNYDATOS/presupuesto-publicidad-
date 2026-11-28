@@ -2,13 +2,7 @@
 # Algoritmos y Estructuras de Datos - Unidad 5
 
 def mejor_inversion(campanas, presupuesto):
-    """
-    Resuelve el problema de la mochila 0/1 mediante programación dinámica.
 
-    Devuelve:
-        - retorno_maximo: mayor retorno posible sin superar el presupuesto.
-        - seleccionadas: nombres de las campañas que producen ese retorno.
-    """
     n = len(campanas)
 
     # dp[i][w] representa el retorno máximo usando las primeras i campañas
